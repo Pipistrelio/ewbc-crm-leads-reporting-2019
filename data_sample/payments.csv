@@ -1,0 +1,4 @@
+payment_id,paid_at,lead_email,lead_phone,amount,currency
+101,2019-05-04T10:05:00,anna.kovalenko@example.com,+380671234567,1200,EUR
+102,2019-05-05T11:00:00,sergey.ivanov@example.com,+7 911 555-22-33,950,EUR
+
