@@ -16,7 +16,7 @@ payments, cleaning duplicates, and producing simple daily funnel reports.
 4. Exports daily metrics as CSV reports.
 
 ## Usage
-```bash
+
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 
